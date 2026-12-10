@@ -1,0 +1,26 @@
+# default colors
+[colors.primary]
+background = '#1A1B26'
+foreground = '#C0CAF5'
+
+# normal colors
+[colors.normal]
+black = '#15161E'
+red = '#F7768E'
+green = '#9ECE6A'
+yellow = '#E0AF68'
+blue = 	'#7AA2F7'
+magenta = '#BB9AF7'
+cyan = 	'#7DCFFF'
+white = '#A9B1D6'
+
+# bright colors
+[colors.bright]
+black = '#414868'
+red = '#FF899D'
+green = '#9FE044'
+yellow = '#FABA4A'
+blue = '#8DB0FF'
+magenta = '#C7A9FF'
+cyan = '#A4DAFF'
+white = '#C0CAF5'
